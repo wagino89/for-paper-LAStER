@@ -1,0 +1,27 @@
+Dataset,Experiment 1,Model 1,Experiment 2,Model 2,P-value,Corrected P-value (Holm-Bonferroni),Corrected P-value (Holm-Bonferroni) (Annotated),Rosenthals_r
+ISEAR,LAStER,stacking_clf,Baseline Non-Ensemble Experiment,xgboost,0.921875,1.0,1.0000,0.03101313768995196
+ISEAR,LAStER,stacking_clf,Baseline Non-Ensemble Experiment,naive_bayes,0.3828125,1.0,1.0000,0.27598016000295517
+ISEAR,LAStER,stacking_clf,Baseline Non-Ensemble Experiment,linear_model,0.00390625,0.08984375,0.0898,0.9125178818969072
+ISEAR,LAStER,stacking_clf,Baseline Non-Ensemble Experiment,random_forest,1.0,1.0,1.0000,0.0
+ISEAR,LAStER,stacking_clf,Baseline Non-Ensemble Experiment,linearSVC,0.193359375,1.0,1.0000,0.41131910581591496
+ISEAR,LAStER,stacking_clf,NRC Non-Ensemble Experiment,xgboost,0.25,1.0,1.0000,0.3637724146951587
+ISEAR,LAStER,stacking_clf,NRC Non-Ensemble Experiment,naive_bayes,0.130859375,1.0,1.0000,0.47773214363474176
+ISEAR,LAStER,stacking_clf,NRC Non-Ensemble Experiment,linear_model,0.001953125,0.05078125,0.0508,0.9794424813518325
+ISEAR,LAStER,stacking_clf,NRC Non-Ensemble Experiment,random_forest,0.203125,1.0,1.0000,0.40246264811634835
+ISEAR,LAStER,stacking_clf,NRC Non-Ensemble Experiment,linearSVC,0.048828125,0.68359375,0.6836,0.6229969713200242
+ISEAR,LAStER,stacking_clf,Baseline Ensemble Experiment,stacking_clf,0.083984375,1.0,1.0000,0.5464483694727179
+ISEAR,LAStER,stacking_clf,Baseline Ensemble Experiment,voting_clf,0.009765625,0.21484375,0.2148,0.8171387393167395
+ISEAR,LAStER,stacking_clf,LAStER,voting_clf,0.01953125,0.390625,0.3906,0.7384655273896698
+ISEAR,LAStER,voting_clf,Baseline Non-Ensemble Experiment,xgboost,0.01171875,0.24609375,0.2461,0.7970527853825942
+ISEAR,LAStER,voting_clf,Baseline Non-Ensemble Experiment,naive_bayes,0.060546875,0.787109375,0.7871,0.5934931241556972
+ISEAR,LAStER,voting_clf,Baseline Non-Ensemble Experiment,linear_model,0.375,1.0,1.0000,0.280540374488064
+ISEAR,LAStER,voting_clf,Baseline Non-Ensemble Experiment,random_forest,0.01953125,0.390625,0.3906,0.7384655273896698
+ISEAR,LAStER,voting_clf,Baseline Non-Ensemble Experiment,linearSVC,0.01953125,0.390625,0.3906,0.7384655273896698
+ISEAR,LAStER,voting_clf,NRC Non-Ensemble Experiment,xgboost,0.02734375,0.4375,0.4375,0.6977803512736567
+ISEAR,LAStER,voting_clf,NRC Non-Ensemble Experiment,naive_bayes,0.001953125,0.05078125,0.0508,0.9794424813518325
+ISEAR,LAStER,voting_clf,NRC Non-Ensemble Experiment,linear_model,0.041015625,0.615234375,0.6152,0.6461709693240051
+ISEAR,LAStER,voting_clf,NRC Non-Ensemble Experiment,random_forest,0.001953125,0.05078125,0.0508,0.9794424813518325
+ISEAR,LAStER,voting_clf,NRC Non-Ensemble Experiment,linearSVC,0.361328125,1.0,1.0000,0.2886644957115953
+ISEAR,LAStER,voting_clf,Baseline Ensemble Experiment,stacking_clf,0.67578125,1.0,1.0000,0.13225494959419226
+ISEAR,LAStER,voting_clf,Baseline Ensemble Experiment,voting_clf,0.6953125,1.0,1.0000,0.12385246116298886
+ISEAR,LAStER,voting_clf,LAStER,stacking_clf,0.01953125,0.390625,0.3906,0.7384655273896698

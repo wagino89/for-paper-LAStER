@@ -1,0 +1,6 @@
+,Predicted anger,Predicted fear,Predicted joy,Predicted sadness,Predicted surprise
+Actual anger,1,254,15,51,28
+Actual fear,33,1069,112,231,227
+Actual joy,1,413,163,44,84
+Actual sadness,9,728,38,79,56
+Actual surprise,13,654,88,63,52

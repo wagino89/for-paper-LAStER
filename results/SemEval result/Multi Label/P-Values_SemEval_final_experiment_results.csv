@@ -1,0 +1,25 @@
+Comparison,P-value
+LAStER (stacking_clf) vs Baseline Non-Ensemble Experiment (linearSVC),0.46875
+LAStER (stacking_clf) vs Baseline Non-Ensemble Experiment (linear_model),0.515625
+LAStER (stacking_clf) vs Baseline Non-Ensemble Experiment (naive_bayes),0.046875
+LAStER (stacking_clf) vs Baseline Non-Ensemble Experiment (random_forest),0.046875
+LAStER (stacking_clf) vs Baseline Non-Ensemble Experiment (xgboost),0.09375
+LAStER (stacking_clf) vs NRC Non-Ensemble Experiment (linearSVC),1.0
+LAStER (stacking_clf) vs NRC Non-Ensemble Experiment (linear_model),0.65625
+LAStER (stacking_clf) vs NRC Non-Ensemble Experiment (naive_bayes),1.0
+LAStER (stacking_clf) vs NRC Non-Ensemble Experiment (random_forest),1.0
+LAStER (stacking_clf) vs NRC Non-Ensemble Experiment (xgboost),0.046875
+LAStER (stacking_clf) vs Baseline Ensemble Experiment (stacking_clf),0.984375
+LAStER (stacking_clf) vs Baseline Ensemble Experiment (voting_clf),0.984375
+LAStER (voting_clf) vs Baseline Non-Ensemble Experiment (linearSVC),0.328125
+LAStER (voting_clf) vs Baseline Non-Ensemble Experiment (linear_model),1.0
+LAStER (voting_clf) vs Baseline Non-Ensemble Experiment (naive_bayes),0.46875
+LAStER (voting_clf) vs Baseline Non-Ensemble Experiment (random_forest),0.65625
+LAStER (voting_clf) vs Baseline Non-Ensemble Experiment (xgboost),0.9375
+LAStER (voting_clf) vs NRC Non-Ensemble Experiment (linearSVC),1.0
+LAStER (voting_clf) vs NRC Non-Ensemble Experiment (linear_model),0.234375
+LAStER (voting_clf) vs NRC Non-Ensemble Experiment (naive_bayes),1.0
+LAStER (voting_clf) vs NRC Non-Ensemble Experiment (random_forest),1.0
+LAStER (voting_clf) vs NRC Non-Ensemble Experiment (xgboost),0.28125
+LAStER (voting_clf) vs Baseline Ensemble Experiment (stacking_clf),1.0
+LAStER (voting_clf) vs Baseline Ensemble Experiment (voting_clf),1.0

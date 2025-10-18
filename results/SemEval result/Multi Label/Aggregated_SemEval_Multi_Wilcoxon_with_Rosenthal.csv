@@ -1,0 +1,4 @@
+Comparison,Statistic,P-value,Rosenthals_r,Corrected P-value (Holm-Bonferroni),Significant (α=0.05)
+LAStER vs Baseline Ensemble Experiment,5.0,0.01953125,0.7384655273896698,0.0390625,True
+LAStER vs Baseline Non-Ensemble Experiment,0.0,0.001953125,0.9794424813518325,0.005859375,True
+LAStER vs NRC Non-Ensemble Experiment,11.0,0.10546875,0.5119411757951574,0.10546875,False

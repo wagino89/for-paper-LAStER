@@ -1,0 +1,27 @@
+Dataset,Experiment 1,Model 1,Experiment 2,Model 2,P-value,Corrected P-value (Holm-Bonferroni),Corrected P-value (Holm-Bonferroni) (Annotated),Rosenthals_r
+SemEval Multi Label,LAStER,stacking_clf,Baseline Non-Ensemble Experiment,xgboost,0.00390625,0.08984375,0.0898,0.9125178818969072
+SemEval Multi Label,LAStER,stacking_clf,Baseline Non-Ensemble Experiment,naive_bayes,0.001953125,0.05078125,0.0508,0.9794424813518325
+SemEval Multi Label,LAStER,stacking_clf,Baseline Non-Ensemble Experiment,linear_model,0.021484375,0.37109375,0.3711,0.7271222025711669
+SemEval Multi Label,LAStER,stacking_clf,Baseline Non-Ensemble Experiment,random_forest,0.001953125,0.05078125,0.0508,0.9794424813518325
+SemEval Multi Label,LAStER,stacking_clf,Baseline Non-Ensemble Experiment,linearSVC,0.01953125,0.37109375,0.3711,0.7384655273896698
+SemEval Multi Label,LAStER,stacking_clf,NRC Non-Ensemble Experiment,xgboost,0.001953125,0.05078125,0.0508,0.9794424813518325
+SemEval Multi Label,LAStER,stacking_clf,NRC Non-Ensemble Experiment,naive_bayes,0.048828125,0.546875,0.5469,0.6229969713200242
+SemEval Multi Label,LAStER,stacking_clf,NRC Non-Ensemble Experiment,linear_model,0.02734375,0.4375,0.4375,0.6977803512736567
+SemEval Multi Label,LAStER,stacking_clf,NRC Non-Ensemble Experiment,random_forest,0.052734375,0.546875,0.5469,0.6125615599622455
+SemEval Multi Label,LAStER,stacking_clf,NRC Non-Ensemble Experiment,linearSVC,0.083984375,0.671875,0.6719,0.5464483694727179
+SemEval Multi Label,LAStER,stacking_clf,Baseline Ensemble Experiment,stacking_clf,0.041015625,0.546875,0.5469,0.6461709693240051
+SemEval Multi Label,LAStER,stacking_clf,Baseline Ensemble Experiment,voting_clf,0.041015625,0.546875,0.5469,0.6461709693240051
+SemEval Multi Label,LAStER,stacking_clf,LAStER,voting_clf,0.275390625,1.0,1.0000,0.3449198877858647
+SemEval Multi Label,LAStER,voting_clf,Baseline Non-Ensemble Experiment,xgboost,0.0390625,0.546875,0.5469,0.6525448173979665
+SemEval Multi Label,LAStER,voting_clf,Baseline Non-Ensemble Experiment,naive_bayes,0.01953125,0.37109375,0.3711,0.7384655273896698
+SemEval Multi Label,LAStER,voting_clf,Baseline Non-Ensemble Experiment,linear_model,0.431640625,1.0,1.0000,0.24867749720527507
+SemEval Multi Label,LAStER,voting_clf,Baseline Non-Ensemble Experiment,random_forest,0.02734375,0.4375,0.4375,0.6977803512736567
+SemEval Multi Label,LAStER,voting_clf,Baseline Non-Ensemble Experiment,linearSVC,0.013671875,0.2734375,0.2734,0.7797452218554403
+SemEval Multi Label,LAStER,voting_clf,NRC Non-Ensemble Experiment,xgboost,0.01171875,0.24609375,0.2461,0.7970527853825942
+SemEval Multi Label,LAStER,voting_clf,NRC Non-Ensemble Experiment,naive_bayes,0.203125,1.0,1.0000,0.40246264811634835
+SemEval Multi Label,LAStER,voting_clf,NRC Non-Ensemble Experiment,linear_model,0.009765625,0.21484375,0.2148,0.8171387393167395
+SemEval Multi Label,LAStER,voting_clf,NRC Non-Ensemble Experiment,random_forest,0.287109375,1.0,1.0000,0.33661948373095874
+SemEval Multi Label,LAStER,voting_clf,NRC Non-Ensemble Experiment,linearSVC,0.310546875,1.0,1.0000,0.3206787322357359
+SemEval Multi Label,LAStER,voting_clf,Baseline Ensemble Experiment,stacking_clf,0.4921875,1.0,1.0000,0.21719590193675758
+SemEval Multi Label,LAStER,voting_clf,Baseline Ensemble Experiment,voting_clf,0.064453125,0.580078125,0.5801,0.5847154057529631
+SemEval Multi Label,LAStER,voting_clf,LAStER,stacking_clf,0.275390625,1.0,1.0000,0.3449198877858647
